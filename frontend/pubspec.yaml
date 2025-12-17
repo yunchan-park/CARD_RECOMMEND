@@ -1,0 +1,55 @@
+name: card_buddy
+description: 카드버디 - 카드 혜택 관리 앱
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # 상태 관리
+  provider: ^6.1.1
+  
+  # HTTP 클라이언트
+  http: ^1.1.0
+  dio: ^5.4.0
+  
+  # 위치 서비스
+  geolocator: ^14.0.2
+  permission_handler: ^12.0.1
+  
+  # UI
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  intl: ^0.20.2
+  google_fonts: ^6.1.0
+  shimmer: ^3.0.0
+  flutter_animate: ^4.5.0
+  lottie: ^3.0.0
+  
+  # 로컬 저장소
+  shared_preferences: ^2.2.2
+  
+  # 유틸리티
+  uuid: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - 카드.png
+    - KB_굿데이카드.png
+    - KB_청춘대로톡톡카드.png
+    - 카드의정석_Shopping.png
+    - 토스_LIKITALL.png
+    - 토스_삼성카드.png
+    - 토스_신한MR.LIFE.png
+
